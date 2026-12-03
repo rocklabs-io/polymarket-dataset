@@ -311,11 +311,17 @@ state/
 
 ## Access
 
-We provide **free access** to these datasets for students and academic researchers.
+Due to high request volume, we no longer offer unconditional free downloads, and direct email requests for raw data are not processed.
 
-To request access, contact us with:
-- Your name and institutional affiliation
-- Intended use case or research topic
+We **selectively share dataset archives** with researchers and practitioners who:
+- Have a concrete, testable market-microstructure or pricing hypothesis, and
+- Commit to **sharing empirical findings, summary notebooks, or working drafts** back with Rocklabs.
+
+**Format & Delivery Policy:**
+- Archives are shared strictly **by UTC date range** as raw hourly `.jsonl.zst` files covering all active markets, paired with daily metadata index snapshots (`raw/_index/YYYY-MM-DD/polymarket_index.json`).
+- **No custom extraction:** We do not prepare custom per-market, per-event, or per-category subsets. Researchers extract and filter specific markets themselves using the index files and parsing flow documented above.
+
+**Apply for access:** [Submit Research Access Application (Google Form)](https://docs.google.com/forms/d/e/1FAIpQLSf-fGIGHFIJyxwWFMh_WcVn6OLnO57zJM-NHFEovVJ5WGN35w/viewform)
 
 ## Citation
 
@@ -325,11 +331,12 @@ If you use this data in a publication, please cite:
 Rocklabs Polymarket Dataset, https://rocklabs.io
 ```
 
-## Contact
+## Links & Contact
 
-- **Email:** hello@rocklabs.io
+- **Dataset Access Application:** [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSf-fGIGHFIJyxwWFMh_WcVn6OLnO57zJM-NHFEovVJ5WGN35w/viewform)
 - **Website:** [rocklabs.io](https://rocklabs.io)
 - **Data Catalog:** [rocklabs.io/data](https://rocklabs.io/data)
+- **General Inquiries (non-dataset requests):** hello@rocklabs.io
 
 ## License
 
